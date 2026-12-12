@@ -9,10 +9,10 @@ tool (
 )
 
 require (
-	github.com/caarlos0/env/v11 v11.4.1
-	github.com/charmbracelet/bubbles v1.0.0
-	github.com/charmbracelet/bubbletea v1.3.10
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/caarlos0/env/v11 v11.4.2
+	github.com/charmbracelet/bubbles v1.0.1
+	github.com/charmbracelet/bubbletea v1.3.11
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/grandcat/zeroconf v1.0.0
 	github.com/joho/godotenv v1.5.1
 	github.com/mdlayher/arp v0.0.0-20260923112748-e9ee4960293e
